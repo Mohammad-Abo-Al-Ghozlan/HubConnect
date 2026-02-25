@@ -1,6 +1,7 @@
 # HubConnect
 
 A full-stack team management platform for coding bootcamps and tech hubs. Instructors manage cohorts, courses, teams, and tasks; students submit work, chat in real-time, and track attendance — all from one dashboard.
+The HubConnect is a web-based platform designed to unify and streamline the Digital Hub training experience. The platform consolidates key functions currently spread across Discord, Classroom, and GitHub into a single, cohesive system. Its goal is to improve task management, team collaboration, and project tracking while reducing overhead for students and instructors.
 
 ---
 
@@ -277,3 +278,4 @@ Creates demo accounts:
 ## License
 
 MIT
+
